@@ -17,7 +17,7 @@ bash <(curl -fsSL https://raw.githubusercontent.com/a69773365-hue/sing-box_vless
 
 ## 安装步骤
 
-1. 检测系统后输入 `y` 允许安装依赖
+1. 自动检测系统和架构，直接下载安装依赖、sing-box 和 cloudflared
 1. 输入 vless/ss/vmess/anytls/https 链接或订阅地址作为中转出口，空格或回车跳过（本机直连）
 2. 输入 Hysteria2 端口（UDP），回车随机
 3. 输入 VLESS-Reality 端口（TCP），回车随机
